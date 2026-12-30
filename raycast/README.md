@@ -1,3 +1,7 @@
 # Raycast
 
-`~/.config/raycast` on this machine currently contains `extensions/node_modules/` only, so it is intentionally excluded from this repository.
+`~/.config/raycast` stores installed extension bundles, `node_modules/`, and `node-compile-cache/`, which are intentionally excluded from this repository.
+
+Installed extensions:
+
+- `browser-tabs`
