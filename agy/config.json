@@ -1,0 +1,38 @@
+{
+  "plugins": {
+    "figma": {
+      "installProvenance": {
+        "installedAt": "2026-12-25T22:05:55.026184700Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/figma",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "2.2.239-agy.82ddeba0"
+      }
+    },
+    "pocock": {
+      "enabled": true
+    },
+    "pstack": {
+      "enabled": true
+    },
+    "swarm": {
+      "enabled": true
+    }
+  },
+  "userSettings": {
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "conversationWidth": "CONVERSATION_WIDTH_NARROW",
+    "enableTerminalSandbox": false,
+    "globalPermissionGrants": {
+      "allow": [
+        "command(git status)"
+      ]
+    },
+    "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ALLOW",
+    "permissionGrantsV2Migrated": true,
+    "permissionPreset": "AGENT_PERMISSION_PRESET_TURBO",
+    "remoteControlHostname": "<YOUR_HOSTNAME>",
+    "sandboxEnabledAtV2Migration": false
+  }
+}

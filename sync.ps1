@@ -32,6 +32,11 @@ $Mappings = @(
     @{ Repo = "obsidian\hotkeys.json";                   Live = "$ObsidianVault\hotkeys.json" }
     @{ Repo = "obsidian\templates.json";                 Live = "$ObsidianVault\templates.json" }
     @{ Repo = "obsidian\types.json";                     Live = "$ObsidianVault\types.json" }
+    @{ Repo = "agy\config.json";                         Live = "$env:USERPROFILE\.gemini\config\config.json" }
+    @{ Repo = "agy\hooks.json";                          Live = "$env:USERPROFILE\.gemini\config\hooks.json" }
+    @{ Repo = "agy\mcp_config.json";                     Live = "$env:USERPROFILE\.gemini\config\mcp_config.json" }
+    @{ Repo = "agy\settings.json";                       Live = "$env:USERPROFILE\.gemini\antigravity-cli\settings.json" }
+    @{ Repo = "agy\statusline.config.json";              Live = "$env:USERPROFILE\.agy-powerline\statusline.config.json" }
 )
 
 foreach ($item in $Mappings) {
