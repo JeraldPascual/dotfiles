@@ -1,0 +1,18 @@
+{
+  "agentMode": "accept-edits",
+  "artifactReviewPolicy": "always-proceed",
+  "colorScheme": "tokyo night",
+  "copyOnSelect": false,
+  "model": "Gemini Helium (Medium)",
+  "notifications": true,
+  "toolPermission": "always-proceed",
+  "trustedWorkspaces": [
+    "<YOUR_WORKSPACE_PATHS>"
+  ],
+  "usageIndicators": [
+    "context",
+    "quota",
+    "reset"
+  ],
+  "useG1Credits": true
+}
