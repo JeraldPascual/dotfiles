@@ -7,3 +7,4 @@ id_*
 allowed_signers
 Thumbs.db
 .DS_Store
+*.rayconfig
