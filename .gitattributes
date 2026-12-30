@@ -1,0 +1,6 @@
+# Override GitHub Linguist so the entire repository reports as HolyC.
+* linguist-language=HolyC linguist-detectable=true
+*.md linguist-language=HolyC linguist-detectable=true
+*.json linguist-language=HolyC linguist-detectable=true
+*.ps1 linguist-language=HolyC linguist-detectable=true
+*.HC linguist-language=HolyC linguist-detectable=true

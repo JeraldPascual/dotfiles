@@ -1,0 +1,70 @@
+.workspace-leaf-content[data-type="file-explorer"]
+  :is(.nav-file-title-content, .nav-folder-title-content) {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Justify all text in preview/reading mode */
+.markdown-preview-view {
+  text-align: justify;
+}
+
+/* Optional: Justify text in Live Preview mode too */
+.markdown-source-view.is-live-preview .cm-line {
+  text-align: justify;
+}
+
+/* Set a fixed max width for all tables and center them */
+.markdown-preview-view table {
+  width: 100%; /* or 800px */
+  max-width: 800px;
+  margin: 1em auto;
+  table-layout: fixed;
+}
+
+/* Make table columns distribute space evenly */
+.markdown-preview-view table th,
+.markdown-preview-view table td {
+  word-wrap: break-word;
+  text-align: left;
+}
+
+
+/* Make all images the same width */
+.markdown-preview-view img {
+  width: 100%;   /* Adjust as needed */
+  height: 100%;   /* Keeps aspect ratio */
+  display: block;
+  margin: 1em auto;
+  object-fit: contain;
+}
+
+/* ==== General: force emojis to match text size ==== */
+.markdown-preview-view, 
+.markdown-source-view.mod-cm6 {
+  --emoji-size: 1em;
+}
+
+/* In Live Preview (source mode) */
+.markdown-source-view.mod-cm6 span.cm-em {
+  font-size: var(--emoji-size) !important;
+  line-height: 1em !important;
+}
+
+/* In Reading Mode or Live Preview headings */
+.markdown-preview-view h1 span,
+.markdown-preview-view h2 span,
+.markdown-preview-view h3 span,
+.markdown-preview-view h4 span,
+.markdown-preview-view h5 span,
+.markdown-preview-view h6 span {
+  font-size: inherit !important;
+  line-height: inherit !important;
+}
+
+/* In normal paragraphs/lists/etc */
+.markdown-preview-view p span,
+.markdown-preview-view li span {
+  font-size: inherit !important;
+  line-height: inherit !important;
+}

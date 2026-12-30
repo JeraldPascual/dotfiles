@@ -1,0 +1,17 @@
+{
+  "theme": "obsidian",
+  "baseFontSize": 15,
+  "interfaceFontFamily": "Monocraft,Google Sans",
+  "cssTheme": "",
+  "accentColor": "#00b07e",
+  "textFontFamily": "Monocraft,Google Sans",
+  "enabledCssSnippets": [
+    "header1",
+    "wrap-folder-names",
+    "portfolio-dark"
+  ],
+  "baseFontSizeAction": true,
+  "monospaceFontFamily": "Brass Mono Code",
+  "autoFullScreen": true,
+  "showRibbon": true
+}

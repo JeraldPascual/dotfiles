@@ -1,0 +1,306 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   JERALD PORTFOLIO THEME FOR OBSIDIAN (CLEAN FONT-SAFE EDITION)
+   • Dark Mode: Midnight Purple (#0d0519) + Petronas Emerald (#00c58e)
+   • Light Mode: Soft Mint (#ecfdf5) + Unified Purple (#6b21a8)
+───────────────────────────────────────────────────────────────────────────── */
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   1. DARK MODE PALETTE (#0d0519 Midnight Purple + #00c58e Emerald)
+───────────────────────────────────────────────────────────────────────────── */
+.theme-dark {
+  --background-primary: #0d0519;
+  --background-primary-alt: #140827;
+  --background-secondary: #140827;
+  --background-secondary-alt: #0d0519;
+  --background-modifier-border: rgba(168, 85, 247, 0.15);
+  --background-modifier-form-field: #1e0b38;
+  --background-modifier-active-hover: #1e0b38;
+  --background-modifier-hover: rgba(168, 85, 247, 0.12);
+
+  --interactive-accent: #00c58e;
+  --interactive-accent-hover: #38efad;
+  --text-accent: #00c58e;
+  --text-accent-hover: #38efad;
+  --link-color: #00c58e;
+  --link-color-hover: #38efad;
+
+  --text-normal: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-faint: #64748b;
+  --bold-color: #ffffff;
+
+  --h1-color: #ffffff;
+  --h2-color: #00c58e;
+  --h3-color: #a855f7;
+  --h4-color: #ffffff;
+  --h5-color: #cbd5e1;
+  --h6-color: #94a3b8;
+
+  --code-normal: #00c58e;
+  --code-background: #140827;
+  --code-block-bg: #140827;
+  --code-border: rgba(168, 85, 247, 0.15);
+
+  --tag-color: #00c58e;
+  --tag-background: rgba(0, 197, 142, 0.1);
+
+  --checkbox-color: #00c58e;
+  --checkbox-border-color: #a855f7;
+  --nav-item-color: #cbd5e1;
+  --nav-item-color-hover: #ffffff;
+  --nav-item-color-active: #00c58e;
+  --divider-color: rgba(168, 85, 247, 0.15);
+  --quote-bg: rgba(20, 8, 39, 0.7);
+  --quote-border: #00c58e;
+  --quote-text: #ffffff;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   2. LIGHT MODE PALETTE (#ecfdf5 Soft Mint + #6b21a8 Unified Purple)
+───────────────────────────────────────────────────────────────────────────── */
+.theme-light {
+  --background-primary: #ecfdf5;
+  --background-primary-alt: #ffffff;
+  --background-secondary: #f0fdf4;
+  --background-secondary-alt: #dcfce7;
+  --background-modifier-border: rgba(107, 33, 168, 0.12);
+  --background-modifier-form-field: #ffffff;
+  --background-modifier-active-hover: #dcfce7;
+  --background-modifier-hover: rgba(107, 33, 168, 0.08);
+
+  --interactive-accent: #6b21a8;
+  --interactive-accent-hover: #581c87;
+  --text-accent: #6b21a8;
+  --text-accent-hover: #581c87;
+  --link-color: #6b21a8;
+  --link-color-hover: #581c87;
+
+  --text-normal: #334155;
+  --text-muted: #64748b;
+  --text-faint: #94a3b8;
+  --bold-color: #0f172a;
+
+  --h1-color: #0f172a;
+  --h2-color: #6b21a8;
+  --h3-color: #6b21a8;
+  --h4-color: #0f172a;
+  --h5-color: #334155;
+  --h6-color: #64748b;
+
+  --code-normal: #6b21a8;
+  --code-background: #ffffff;
+  --code-block-bg: #ffffff;
+  --code-border: rgba(107, 33, 168, 0.14);
+
+  --tag-color: #6b21a8;
+  --tag-background: rgba(107, 33, 168, 0.08);
+
+  --checkbox-color: #6b21a8;
+  --checkbox-border-color: #6b21a8;
+  --nav-item-color: #334155;
+  --nav-item-color-hover: #0f172a;
+  --nav-item-color-active: #6b21a8;
+  --divider-color: rgba(107, 33, 168, 0.12);
+  --quote-bg: rgba(255, 255, 255, 0.85);
+  --quote-border: #6b21a8;
+  --quote-text: #0f172a;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   3. HEADINGS TYPOGRAPHY & FONT WEIGHTS (Uses your selected font)
+───────────────────────────────────────────────────────────────────────────── */
+.markdown-rendered h1, .cm-header-1 {
+  font-weight: 800 !important;
+  color: var(--h1-color) !important;
+  font-size: 2.1em !important;
+  letter-spacing: -0.03em !important;
+  line-height: 1.25 !important;
+  margin-top: 1.3em !important;
+  margin-bottom: 0.5em !important;
+}
+
+.markdown-rendered h2, .cm-header-2 {
+  font-weight: 700 !important;
+  color: var(--h2-color) !important;
+  font-size: 1.6em !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.3 !important;
+  margin-top: 1.2em !important;
+  margin-bottom: 0.4em !important;
+}
+
+.markdown-rendered h3, .cm-header-3 {
+  font-weight: 700 !important;
+  color: var(--h3-color) !important;
+  font-size: 1.25em !important;
+  letter-spacing: -0.01em !important;
+  line-height: 1.4 !important;
+}
+
+.markdown-rendered h4, .cm-header-4 {
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  font-size: 0.85em !important;
+  letter-spacing: 0.08em !important;
+  color: var(--h4-color) !important;
+}
+
+.markdown-rendered strong, .cm-strong {
+  font-weight: 700 !important;
+  color: var(--bold-color) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   4. EDITORIAL BLOCKQUOTES
+───────────────────────────────────────────────────────────────────────────── */
+.markdown-rendered blockquote {
+  font-style: italic !important;
+  font-size: 1.05em !important;
+  border-left: 3px solid var(--quote-border) !important;
+  background-color: var(--quote-bg) !important;
+  color: var(--quote-text) !important;
+  padding: 12px 18px !important;
+  margin: 1.4em 0 !important;
+  border-radius: 0 12px 12px 0 !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   5. CODE BLOCKS & INLINE CODE (Seamless Single Container Fix)
+───────────────────────────────────────────────────────────────────────────── */
+.markdown-rendered :not(pre) > code,
+.cm-s-obsidian span.cm-inline-code {
+  font-family: var(--font-monospace) !important;
+  font-size: 0.88em !important;
+  font-weight: 600 !important;
+  color: var(--code-normal) !important;
+  background-color: var(--code-background) !important;
+  padding: 2px 6px !important;
+  border-radius: 6px !important;
+  border: 1px solid var(--code-border) !important;
+}
+
+.markdown-rendered pre {
+  background-color: var(--code-block-bg) !important;
+  border: 1px solid var(--code-border) !important;
+  border-radius: 12px !important;
+  padding: 14px 18px !important;
+  margin: 1.2em 0 !important;
+  overflow-x: auto !important;
+}
+
+.markdown-rendered pre > code {
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  color: var(--text-normal) !important;
+  font-family: var(--font-monospace) !important;
+  font-size: 0.9em !important;
+  line-height: 1.6 !important;
+}
+
+.cm-s-obsidian .HyperMD-codeblock {
+  font-family: var(--font-monospace) !important;
+  font-size: 0.9em !important;
+  line-height: 1.6 !important;
+  background-color: var(--code-block-bg) !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding-left: 18px !important;
+  padding-right: 18px !important;
+  border-left: 1px solid var(--code-border) !important;
+  border-right: 1px solid var(--code-border) !important;
+}
+
+.cm-s-obsidian .HyperMD-codeblock-begin {
+  border-top: 1px solid var(--code-border) !important;
+  border-top-left-radius: 12px !important;
+  border-top-right-radius: 12px !important;
+  padding-top: 10px !important;
+}
+
+.cm-s-obsidian .HyperMD-codeblock-end {
+  border-bottom: 1px solid var(--code-border) !important;
+  border-bottom-left-radius: 12px !important;
+  border-bottom-right-radius: 12px !important;
+  padding-bottom: 10px !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   6. LINKS & INTERNAL WIKI-LINKS
+───────────────────────────────────────────────────────────────────────────── */
+.markdown-rendered a,
+.cm-link,
+.cm-hmd-internal-link {
+  color: var(--link-color) !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+}
+
+.markdown-rendered a:hover,
+.cm-link:hover,
+.cm-hmd-internal-link:hover {
+  color: var(--link-color-hover) !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   7. TASK LIST CHECKBOXES
+───────────────────────────────────────────────────────────────────────────── */
+.task-list-item-checkbox {
+  appearance: none !important;
+  border-radius: 6px !important;
+  border: 1.5px solid var(--checkbox-border-color) !important;
+  background-color: var(--background-primary-alt) !important;
+  width: 16px !important;
+  height: 16px !important;
+  position: relative !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.task-list-item-checkbox:checked {
+  background-color: var(--checkbox-color) !important;
+  border-color: var(--checkbox-color) !important;
+}
+
+.task-list-item-checkbox:checked::after {
+  content: '✓' !important;
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  color: var(--background-primary) !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   8. TABLES
+───────────────────────────────────────────────────────────────────────────── */
+.markdown-rendered table {
+  border-collapse: collapse !important;
+  width: 100% !important;
+  margin: 1.5em 0 !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  border: 1px solid var(--background-modifier-border) !important;
+}
+
+.markdown-rendered th {
+  background-color: var(--background-primary-alt) !important;
+  color: var(--bold-color) !important;
+  font-weight: 700 !important;
+  padding: 10px 14px !important;
+  border-bottom: 1px solid var(--background-modifier-border) !important;
+}
+
+.markdown-rendered td {
+  padding: 9px 14px !important;
+  border-bottom: 1px solid var(--background-modifier-border) !important;
+}
+
+.markdown-rendered tr:hover td {
+  background-color: var(--background-modifier-hover) !important;
+}

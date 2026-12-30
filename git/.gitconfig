@@ -1,0 +1,18 @@
+[core]
+	editor = "code --wait"
+[gpg]
+	format = ssh
+[user]
+	name = <YOUR_NAME>
+	email = <YOUR_EMAIL>
+	signingkey = <PATH_TO_SIGNING_KEY>.pub
+[commit]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = <PATH_TO_ALLOWED_SIGNERS>
+[credential "https://github.com"]
+	helper =
+	helper = !<PATH_TO_GH_EXE> auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !<PATH_TO_GH_EXE> auth git-credential

@@ -1,0 +1,181 @@
+{
+  "workbench.startupEditor": "none",
+  "workbench.list.horizontalScrolling": true,
+  "workbench.tips.enabled": false,
+  "editor.minimap.enabled": false,
+  "breadcrumbs.enabled": false,
+  "workbench.iconTheme": "charmed-warm",
+  "material-icon-theme.hidesExplorerArrows": true,
+  "workbench.tree.enableStickyScroll": false,
+  "workbench.tree.indent": 10,
+  "explorer.decorations.badges": false,
+  "git.decorations.enabled": false,
+  "window.customTitleBarVisibility": "never",
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.cursorBlinking": "solid",
+  "editor.cursorStyle": "block",
+  "workbench.colorCustomizations": {
+    "editorCursor.background": "#000000",
+    "editorOverviewRuler.wordHighlightStrongForeground": "#0000",
+    "editorOverviewRuler.selectionHighlightForeground": "#0000",
+    "editorOverviewRuler.rangeHighlightForeground": "#0000",
+    "editorOverviewRuler.wordHighlightForeground": "#0000",
+    "editorOverviewRuler.bracketMatchForeground": "#0000",
+    "editorOverviewRuler.findMatchForeground": "#0000",
+    "editorOverviewRuler.modifiedForeground": "#0000",
+    "editorOverviewRuler.deletedForeground": "#0000",
+    "editorOverviewRuler.warningForeground": "#0000",
+    "editorOverviewRuler.addedForeground": "#0000",
+    "editorOverviewRuler.errorForeground": "#0000",
+    "editorOverviewRuler.infoForeground": "#0000",
+    "editorOverviewRuler.border": "#0000",
+    "[Aura Dracula Spirit (Soft)]": {
+      "editorSuggestWidget.selectedBackground": "#3A334B",
+      "sideBar.background": "#191521"
+    }
+  },
+  "editor.fontFamily": "Monocraft",
+  "editor.fontSize": 12,
+  "editor.fontLigatures": true,
+  "editor.lineHeight": 2,
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": "comment",
+        "settings": {
+          "fontStyle": "italic"
+        }
+      }
+    ]
+  },
+  "editor.stickyScroll.enabled": false,
+  "editor.colorDecorators": false,
+  "editor.codeLens": false,
+  "editor.links": false,
+  "editor.matchBrackets": "never",
+  "editor.parameterHints.enabled": false,
+  "editor.lightbulb.enabled": "off",
+  "editor.hover.enabled": "on",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "scm.diffDecorations": "none",
+  "editor.tabSize": 1,
+  "editor.detectIndentation": true,
+  "editor.showFoldingControls": "never",
+  "editor.guides.indentation": false,
+  "editor.renderLineHighlight": "none",
+  "editor.occurrencesHighlight": "off",
+  "editor.selectionHighlight": false,
+  "editor.scrollbar.horizontal": "hidden",
+  "editor.scrollbar.vertical": "visible",
+  "editor.overviewRulerBorder": false,
+  "editor.hideCursorInOverviewRuler": true,
+  "editor.quickSuggestions": {
+    "other": "off"
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.tabCompletion": "on",
+  "editor.snippetSuggestions": "top",
+  "emmet.triggerExpansionOnTab": true,
+  "files.autoSave": "afterDelay",
+  "update.mode": "none",
+  "extensions.ignoreRecommendations": true,
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true,
+    ".claude/rules": true,
+    "~/.copilot/instructions": true,
+    "~/.claude/rules": true
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "console-ninja.featureSet": "Community",
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "security.workspace.trust.untrustedFiles": "open",
+  "terminal.integrated.fontSize": 16,
+  "explorer.confirmDragAndDrop": false,
+  "editor.wordWrap": "on",
+  "window.commandCenter": false,
+  "explorer.confirmDelete": false,
+  "geminicodeassist.project": "<YOUR_GCP_PROJECT_ID>",
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "workbench.editor.empty.hint": "hidden",
+  "gitlens.views.scm.grouped.views": {
+    "commits": true,
+    "branches": true,
+    "remotes": true,
+    "stashes": true,
+    "tags": true,
+    "worktrees": true,
+    "contributors": true,
+    "fileHistory": false,
+    "repositories": true,
+    "searchAndCompare": false,
+    "launchpad": true
+  },
+  "gitlens.views.drafts.avatars": false,
+  "vsicons.dontShowNewVersionMessage": true,
+  "claudeCode.preferredLocation": "panel",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "terminal.integrated.enablePersistentSessions": false,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "diffEditor.codeLens": true,
+  "smearcursor.animation_easing": "linear",
+  "smearcursor.animation_time": 200,
+  "smearcursor.blink_interval": 200,
+  "smearcursor.blink_time": 200,
+  "smearcursor.max_length": 200,
+  "[java]": {
+    "editor.defaultFormatter": "Oracle.oracle-java"
+  },
+  "workbench.secondarySideBar.showLabels": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "redhat.telemetry.enabled": false,
+  "workbench.colorTheme": "Shades of Purple (Super Dark)",
+  "workbench.statusBar.visible": false,
+  "workbench.sideBar.location": "right",
+  "git.enableSmartCommit": true,
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "window.menuBarVisibility": "compact",
+  "smearCursor.enabled": true,
+  "smearCursor.delayEventToSmear": 2,
+  "smearCursor.timeInterval": 25,
+  "smearCursor.maxLength": 35,
+  "smearCursor.trailingStiffness": 0.25,
+  "jdk.telemetry.enabled": false,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "terminal.integrated.tabs.location": "left",
+  "chat.viewSessions.orientation": "stacked",
+  "git.openRepositoryInParentFolders": "never",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "chat.titleBar.openInAgentsWindow.enabled": false,
+  "terminal.integrated.initialHint": false,
+  "chat.plugins.marketplaces": [
+    "github/awesome-copilot#marketplace",
+    "https://github.com/michael-denyer/pstack-claude"
+  ],
+  "gitlens.graph.details.location": "auto",
+  "chat.agentSkillsLocations": {
+    "~/.agents/skills": true,
+    "~/.copilot/installed-plugins/_direct/https---github-com-mattpocock-skills-ebd869e1/skills/engineering": true,
+    "~/.copilot/installed-plugins/_direct/https---github-com-mattpocock-skills-ebd869e1/skills/productivity": true,
+    "~/.vscode/agent-plugins/github.com/michael-denyer/pstack-claude/plugins/pstack/skills": true
+  },
+  "chat.persistentProgressVerbosity": "compact",
+  "chat.agentSessions.preferredDarkBackgroundImage": "codicons",
+  "chat.agentSessions.preferredDarkBackgroundImageLayout": "repeat"
+}

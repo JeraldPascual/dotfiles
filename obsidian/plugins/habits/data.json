@@ -1,0 +1,87 @@
+﻿{
+  "habitsFolder": "05 HERMITAGE/Journal/Habits/Records",
+  "dashboardLayout": "compact",
+  "cardsPerView": 4,
+  "sortMode": "name",
+  "manualOrder": [],
+  "statusOrdering": true,
+  "groupsEnabled": false,
+  "tableGrouping": true,
+  "groups": {
+    "Health": {
+      "color": "var(--interactive-accent)",
+      "icon": ""
+    },
+    "Productivity": {
+      "color": "var(--color-cyan)",
+      "icon": ""
+    },
+    "Play": {
+      "color": "var(--color-blue)",
+      "icon": ""
+    },
+    "Leisure": {
+      "color": "var(--color-blue)",
+      "icon": ""
+    }
+  },
+  "groupOrder": [],
+  "mobileCardsPerView": 2,
+  "followDailyNoteDate": true,
+  "dailyNoteDateFormat": "YYYY-MM-DD",
+  "enableComments": true,
+  "animations": true,
+  "statsRowsPerPage": 4,
+  "experimental": {
+    "aiSummaries": false,
+    "noteHabits": false,
+    "rescheduling": false
+  },
+  "aiSummary": {
+    "baseUrl": "https://api.openai.com/v1",
+    "apiKey": "",
+    "model": "gpt-4o-mini"
+  },
+  "reminders": {
+    "enabled": false,
+    "target": "daily-note",
+    "notePath": "Habit reminders.md"
+  },
+  "snoozes": {},
+  "frontmatterKeys": {
+    "type": "type",
+    "records": "records",
+    "frequency": "frequency",
+    "weekday": "weekday",
+    "monthDay": "monthDay",
+    "intervalDays": "intervalDays",
+    "time": "time",
+    "goalDirection": "goalDirection",
+    "target": "target",
+    "unit": "unit",
+    "step": "step",
+    "weeklyTarget": "weeklyTarget",
+    "monthlyTarget": "monthlyTarget",
+    "weeklyPerfect": "weeklyPerfect",
+    "monthlyPerfect": "monthlyPerfect",
+    "startDate": "startDate",
+    "pauses": "pauses",
+    "reschedules": "reschedules",
+    "failed": "failed",
+    "skipped": "skipped",
+    "stopped": "stopped",
+    "stopDate": "stopDate",
+    "icon": "icon",
+    "color": "color",
+    "group": "group",
+    "useGroupColor": "useGroupColor",
+    "noteFolder": "noteFolder",
+    "noteFilenameFormat": "noteFilenameFormat",
+    "templatePath": "templatePath",
+    "noteCompletionMode": "noteCompletionMode",
+    "noteChecklistRequirement": "noteChecklistRequirement",
+    "noteChecklistMin": "noteChecklistMin",
+    "noteFailKeyword": "noteFailKeyword",
+    "comments": "comments"
+  }
+}
