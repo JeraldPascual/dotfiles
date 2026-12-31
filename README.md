@@ -11,8 +11,9 @@ Windows configuration files.
 - `powershell/Microsoft.PowerShell_profile.ps1` — starter PowerShell profile
 - `agy/` — sanitized Gemini/Antigravity CLI configs (`config.json`, `hooks.json`, `mcp_config.json`, `settings.json`, `statusline.config.json`; no OAuth tokens, sessions, or logs)
 - `obsidian/` — vault settings JSONs, CSS snippets, and sanitized plugin `data.json` files (no `workspace*.json`, plugin binaries, themes, API keys, or conflict copies)
+- `glazewm/config.yaml` — GlazeWM tiling window manager config (auto-starts Zebar)
 - `raycast/` — notes only (`extensions/node_modules` excluded)
-- `scoop/scoopfile.json` — exported Scoop buckets and apps (Windows `brew bundle`)
+- `scoop/scoopfile.json` — exported Scoop buckets and apps (`glazewm`, `yazi`, `zebar`; Windows `brew bundle`)
 - `bless.HC` — workstation initialization
 - `sync.ps1` — copy-based sync script (no admin or Developer Mode required)
 

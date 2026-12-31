@@ -4,14 +4,44 @@
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
             "Updated": {
-                "value": "\/Date(1798518923000)\/",
+                "value": "\/Date(1798604757000)\/",
                 "DisplayHint": 2,
-                "DateTime": "Tuesday, December 29, 2026 12:35:23 PM"
+                "DateTime": "Wednesday, December 30, 2026 12:25:57 PM"
             },
-            "Manifests": 1768
+            "Manifests": 1771
+        },
+        {
+            "Name": "extras",
+            "Source": "https://github.com/ScoopInstaller/Extras",
+            "Updated": {
+                "value": "\/Date(1798611468000)\/",
+                "DisplayHint": 2,
+                "DateTime": "Wednesday, December 30, 2026 2:17:48 PM"
+            },
+            "Manifests": 2485
         }
     ],
     "apps": [
-        
+        {
+            "Name": "glazewm",
+            "Version": "3.10.1",
+            "Source": "extras",
+            "Updated": "\/Date(1798612181240)\/",
+            "Info": ""
+        },
+        {
+            "Name": "yazi",
+            "Version": "26.9.1",
+            "Source": "main",
+            "Updated": "\/Date(1798612176991)\/",
+            "Info": ""
+        },
+        {
+            "Name": "zebar",
+            "Version": "3.3.1",
+            "Source": "extras",
+            "Updated": "\/Date(1798612864881)\/",
+            "Info": ""
+        }
     ]
 }
