@@ -37,6 +37,7 @@ $Mappings = @(
     @{ Repo = "agy\mcp_config.json";                     Live = "$env:USERPROFILE\.gemini\config\mcp_config.json" }
     @{ Repo = "agy\settings.json";                       Live = "$env:USERPROFILE\.gemini\antigravity-cli\settings.json" }
     @{ Repo = "agy\statusline.config.json";              Live = "$env:USERPROFILE\.agy-powerline\statusline.config.json" }
+    @{ Repo = "glazewm\config.yaml";                     Live = "$env:USERPROFILE\.glzr\glazewm\config.yaml" }
 )
 
 foreach ($item in $Mappings) {
